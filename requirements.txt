@@ -1,0 +1,12 @@
+
+psutil>=5.9.0
+thop>=0.1.1
+pandas>=2.0.0
+matplotlib>=3.7.0
+ultralytics
+lap
+transformers
+accelerate
+opencv-python-headless
+numpy
+scipy

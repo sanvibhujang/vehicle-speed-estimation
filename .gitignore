@@ -1,0 +1,12 @@
+# Big files stay off GitHub
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+*.onnx
+outputs/
+runs/
+__pycache__/
+.venv/
+venv/
